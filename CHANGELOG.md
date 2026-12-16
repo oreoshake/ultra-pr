@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2026-12-04
+
+- Reloading either side of a split reloads the other.
+
 ## 0.4.0 — 2026-11-25
 
 - New setting, **Collapse test files:** on Files changed, collapses every `.test.ts` and `.test.tsx` file. Test files you expand yourself stay open. On by default.

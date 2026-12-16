@@ -10,6 +10,8 @@ Ultra PR is a Chrome extension that opens a GitHub pull request's Conversation a
 - **Tab IDs and split view state.** Ultra PR reads these from Chrome to decide where to open the paired tab, to keep the two tabs of a split it opened in step, and to avoid reopening a split you've separated.
 - **File names on Files changed pages, while "Collapse test files" or "Collapse image files" is on (both are by default).** Ultra PR reads the names of the files in a pull request to find test and image files, and collapses them on the page. This only changes what the page shows; nothing is saved to GitHub.
 
+- **Whether a github.com page was reloaded.** Ultra PR checks this when a github.com page loads, so reloading one side of a split can reload the other.
+
 Ultra PR doesn't read any other page content, and it doesn't access your GitHub account, cookies or credentials.
 
 ## What the extension stores
